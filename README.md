@@ -1,6 +1,6 @@
-<img src="ochala.jpg" alt="Ochala Edibo smiling, in a navy suit against a blue wall" width="220" align="right">
-
 # Hi, I'm Ochala Edibo
+
+<img src="ochala.jpg" alt="Ochala Edibo smiling, in a navy suit against a blue wall" width="220" align="right">
 
 **Creative director and creative technologist in Abuja, Nigeria.**
 
