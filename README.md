@@ -2,9 +2,11 @@
 
 <img src="ochala.jpg" alt="Ochala Edibo smiling, in a navy suit against a blue wall" width="220" align="right">
 
-**Creative director and creative technologist in Abuja, Nigeria.**
+**Creative director and web developer in Abuja, Nigeria.**
 
-I design brands, then build the websites and apps that carry them. I run [ODS Studio](https://www.ochatoonz.com/), working with clients in Nigeria, the UK and the USA.
+I design brands and build websites and apps with Next.js. I'm the founder of [ODS Studio](https://www.ochatoonz.com/), working with clients in Nigeria, the UK and the USA.
+
+**Available for work.**
 
 [Portfolio](https://ochala-portfolio.vercel.app) · [ODS Studio](https://www.ochatoonz.com/) · [LinkedIn](https://www.linkedin.com/in/ochala-edibo-989900210/) · [Behance](https://www.behance.net/ochalaedibo2) · [Email](mailto:ochatoonzdigitalservices@gmail.com)
 
